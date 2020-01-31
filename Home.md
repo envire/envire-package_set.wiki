@@ -4,41 +4,41 @@
 | envire\-package\_set                  | Raúl        |            |                                       |
 | base\-boost\_serialization            |             |            |                                       |
 | envire\-envire\_smurf                 | Raúl        | Raúl       |                                       |
-| slam\-maps                            |             |            |                                       |
-| envire\-orogen\-envire\_maps          |             |            |                                       |
+| slam\-maps                            | Sascha      |            |                                       |
+| envire\-orogen\-envire\_maps          | Sascha      |            |                                       |
 | envire\-envire\_urdf                  | Raúl        | Raúl       |                                       |
-| envire\-envire\_octomap               |             |            |                                       |
-| envire\-envire\_pcl                   |             |            |                                       |
+| envire\-envire\_octomap               | Sascha      |            |                                       |
+| envire\-envire\_pcl                   | Sascha      |            |                                       |
 | envire\-envire\_gis                   |             |            |                                       |
-| tools\-plugin\_manager                | Raúl        |            |                                       |
-| envire\-envire\_maps                  |             |            |                                       |
+| tools\-plugin\_manager                | Raúl, Sascha |            |                                       |
+| envire\-envire\_maps                  | Sascha      |            |                                       |
 | envire\-envire\_core                  | Raúl        |            |                                       |
 | envire\-envire\_visualizer            | Raúl        |            |                                       |
 | simulation\-orogen\-envire\_mars      | Raúl        | Raúl       |                                       |
 | buildconf                             | Raúl        |            |                                       |
-| gui\-vizkit3d                         |             |            |                                       |
-| base\-logging                         |             |            |                                       |
+| gui\-vizkit3d                         |             |            | Part of envire?                       |
+| base\-logging                         |             |            | Part of envire?                       |
 | envire\-tutorials                     |             |            |                                       |
 | envire\-orogen\-envire\_exporters     |             |            |                                       |
-| envire\-orogen\-envire\_orogen        |             |            |                                       |
+| envire\-orogen\-envire\_orogen        | Sascha      |            |                                       |
 | envire\.github\.io                    |             |            |                                       |
 | simulation\-envire\_mars              | Raúl        |            |                                       |
 | envire\-envire\_fcl                   | Raúl        |            |                                       |
-| base\-types                           |             |            |                                       |
+| base\-types                           |             |            | Part of envire?                       |
 | gui\-vizkit3d\_plugin\_information    |             |            |                                       |
 | envire\-envire\_collision             | Raúl        |            |                                       |
 | envire\-envire\_collider\_mls         | Raúl        |            |                                       |
 | gui\-envire\_visualizer               |             |            |                                       |
 | gui\-envire\_visualizer\_urdf\_plugin |             |            |                                       |
 | envire\-orogen\-envire\_core          |             |            |                                       |
-| envire\-orogen\-envire\_pcl           |             |            |                                       |
-| slam\-orogen\-maps                    |             |            |                                       |
-| envire\-orogen\-envire\_octomap       |             |            |                                       |
+| envire\-orogen\-envire\_pcl           | Sascha      |            |                                       |
+| slam\-orogen\-maps                    |             |            | Obsolete?                             |
+| envire\-orogen\-envire\_octomap       | Sascha      |            |                                       |
 | gdal                                  |             |            |                                       |
 | base\-numeric Archived                |             |            |                                       |
 | smurf                                 | Raúl        |            | Raúl: TODO Check if can be archieved |
 | control\-kdl\_parser                  |             |            |                                       |
 | smurf\_parser                         | Raúl        |            | Raúl: TODO Check if can be archieved |
-| slam\-maps\_converter                 |             |            |                                       |
-| slam\-maps\_fight                     |             |            |                                       |
-| slam\-envire\_old                     |             |            |                                       |
+| slam\-maps\_converter                 |             |            | Archive?                              |
+| slam\-maps\_fight                     |             |            | Archive?                              |
+| slam\-envire\_old                     |             |            | Archive?                              |
