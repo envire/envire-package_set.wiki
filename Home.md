@@ -16,7 +16,7 @@
 | envire\-envire\_visualizer            | Raúl        |            |                                       |
 | simulation\-orogen\-envire\_mars      | Raúl        | Raúl       |                                       |
 | buildconf                             | Raúl        |            |                                       |
-| gui\-vizkit3d                         |             |            | Part of envire?                       |
+| gui\-vizkit3d                         |             |            | Part of envire?  Branch: class_loader_blabla mergen and remove? -> Sascha?                     |
 | base\-logging                         |             |            | Part of envire?                       |
 | envire\-tutorials                     |             |            |                                       |
 | envire\-orogen\-envire\_exporters     |             |            |                                       |
