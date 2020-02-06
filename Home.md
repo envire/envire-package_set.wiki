@@ -9,9 +9,9 @@
 | envire\-envire\_urdf                  | Steffen     | Raúl, Anna | Loader + Visualizer                   |
 | envire\-envire\_octomap               | Sascha      |            | Wrapper + Visualizer                  |
 | envire\-envire\_pcl                   | Sascha      |            | Wrapper                               |
-| envire\-envire\_gis                   |             |            | TODO: Set as discontinued in readme                    |
-| tools\-plugin\_manager                | Raúl, Sascha |            |                                       |
-| envire\-envire\_maps                  | Sascha      |            |                                       |
+| envire\-envire\_gis                   | Raul        |            | TODO: Set as discontinued in readme   |
+| tools\-plugin\_manager                | Sascha | Raúl            | TODO: Move to DFKI-RIC group          |
+| envire\-envire\_maps                  | Sascha      |            | Wrapper for SLAM/maps                 |
 | envire\-envire\_core                  | Raúl        |            |                                       |
 | envire\-envire\_visualizer            | Raúl        |            |                                       |
 | simulation\-orogen\-envire\_mars      | Raúl       | Raúl, Anna        | Move it to separate package_set envire-simulation? -> Raul                                      |
