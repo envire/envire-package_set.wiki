@@ -32,12 +32,12 @@
 | gui\-envire\_visualizer\_urdf\_plugin |             |            |                                       |
 | envire\-orogen\-envire\_core          |             |            | Sascha? Typekit for EnvireGraph                                      |
 | envire\-orogen\-envire\_pcl           | Sascha      |            |                                       |
-| slam\-orogen\-maps                    |             |            | Obsolete? Generate MLS from Pointcloud. Rename to envire\-orogen\-maps-tools?                            |
+| slam\-orogen\-maps                    |             |            | Obsolete? Generate MLS from Pointcloud. Rename to envire\-orogen\-maps-tools or move it to slam?                            |
 | envire\-orogen\-envire\_octomap       | Sascha      |            |                                       |
 | gdal                                  |             |            |                                       |
 | base\-numeric Archived                |             |            |                                       |
 | smurf                                 | Raúl        |            | Raúl: TODO Check if can be archieved |
-| control\-kdl\_parser                  |             |            |                                       |
+| control\-kdl\_parser                  |             |            | Can be acrhived. The pull request was meraged                                     |
 | smurf\_parser                         | Raúl        |            | Raúl: TODO Check if can be archieved |
 | slam\-maps\_converter                 |             |            | Archive?                              |
 | slam\-maps\_fight                     |             |            | Archive?                              |
