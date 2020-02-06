@@ -18,7 +18,7 @@
 | buildconf                             | Raúl        |            |                                       |
 | gui\-vizkit3d                         |             |            | Part of envire?  Branch: class_loader_blabla merge and remove? -> Sascha?                     |
 | base\-logging                         |             |            | Part of envire?  Branch: feature-add-destroy merge and remove?               |
-| envire\-tutorials                     |             |            |                                       |
+| envire\-tutorials                     |             |            | Up to date?                                      |
 | envire\-orogen\-envire\_exporters     |             |            |                                       |
 | envire\-orogen\-envire\_orogen        | Sascha      |            |                                       |
 | envire\.github\.io                    |             |            |                                       |
