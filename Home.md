@@ -35,10 +35,10 @@
 | slam\-orogen\-maps                    | Christoph   |            | Discontinued. Generate MLS from Pointcloud and pose                          |
 | envire\-orogen\-envire\_octomap       | Sascha      |            | Type exporter                                      |
 | gdal                                  | Raúl        |            | Discontinued. If it does not break Entern, then delete |
-| base\-numeric Archived                |             |            | Branch: experimental_oriented_variance repo differs from its original repo. Keep changes or merge it to rock-core/base\-numeric -> Christoph?                                     |
-| smurf                                 | Raúl         | Anna           | The library is used in envire_smurf. Read smurf and create its c++ representation. Move the repo to other group (e.g. simulation)? Branch: urdf_typedefs check if the changes should be moved into master?   |
-| control\-kdl\_parser                  |             |            | Can be acrhived or deleted. The pull request was meraged                                     |
+| base\-numeric Archived                | Christoph             |            | Branch: experimental_oriented_variance repo differs from its original repo. Keep changes or merge it to rock-core/base\-numeric                                      |
+| smurf                                 | Raúl         | Anna           | Used in envire_smurf. Read smurf and create its c++ representation. Branch: urdf_typedefs check if the changes should be moved into master   |
+| control\-kdl\_parser                  | Raúl            |            | Can be acrhived or deleted. The pull request was merged. Check if the Entern installation is fine without it |
 | smurf\_parser                         | Raúl        | Anna            |The repo is behind its fork (arneboe/smurf_parser). Arneboe/smurf_parser is a fork from rock-simulation/smurf_parser. There are difference between two repos. Check it and merge? |
 | slam\-maps\_converter                 |             |            | Empty. Remove?                           |
 | slam\-maps\_fight                     |             |            | Empty. Remove?                              |
-| slam\-envire\_old                     |             |            | Archive? Last commit 6 years ago. Rename to envire_v1?                               |
+| slam\-envire\_old                     | Raul        |            | Remove if not needed.           |
