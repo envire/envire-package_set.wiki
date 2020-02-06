@@ -15,9 +15,9 @@
 | envire\-envire\_core                  | Steffen     | Raúl, Anna, Sascha, Christoph |                    |
 | envire\-envire\_visualizer            | Steffen     | Raúl       |                                       |
 | simulation\-orogen\-envire\_mars      | Raúl        | Anna, Steffen | Move it to separate package_set envire-simulation? Goal is to merge to the rock-simulation group |
-| buildconf                             | Raúl        |            |                                       |
-| gui\-vizkit3d                         |             |            | Part of envire?  Branch: class_loader_blabla merge and remove? -> Sascha?                     |
-| base\-logging                         |             |            | Part of envire?  Branch: feature-add-destroy merge and remove?               |
+| buildconf                             | Steffen     | Raúl       |                                       |
+| gui\-vizkit3d                         | Sascha    |           | Part of Envire?  Branch: class_loader_blabla merge and remove? -> Sascha?                     |
+| base\-logging                         | Raul            |            | Part of envire?  Branch: feature-add-destroy merge and remove?               |
 | envire\-tutorials                     | Anna?            |            | Need it?                                      |
 | envire\-orogen\-envire\_exporters     |             |            |                                       |
 | envire\-orogen\-envire\_orogen        | Sascha      |            |                                       |
