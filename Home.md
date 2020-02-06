@@ -3,11 +3,11 @@
 |---------------------------------------|-------------|------------|---------------------------------------|
 | envire\-package\_set                  | Steffen     | Raúl       |                                       |
 | base\-boost\_serialization            | Anna        | Sascha     |                                       |
-| envire\-envire\_smurf                 | Raúl        | Raúl, Anna |                                       |
-| slam\-maps                            | Sascha      | Sascha, Christoph? Anna           |                          |
-| envire\-orogen\-envire\_maps          | Sascha      |            |                                       |
-| envire\-envire\_urdf                  | Raúl        | Raúl, Anna       |                                       |
-| envire\-envire\_octomap               | Sascha      |            |                                       |
+| envire\-envire\_smurf                 | Raúl        | Anna, Steffen |                                    |
+| slam\-maps                            | Sascha      | Christoph, Anna |                                  |
+| envire\-orogen\-envire\_maps          | Sascha      | Anna       |                                       |
+| envire\-envire\_urdf                  | Steffen     | Raúl, Anna | Loader + Visualizer                   |
+| envire\-envire\_octomap               | Sascha      |            | Wrapper + Visualizer                  |
 | envire\-envire\_pcl                   | Sascha      |            |                                       |
 | envire\-envire\_gis                   |             |            |                                       |
 | tools\-plugin\_manager                | Raúl, Sascha |            |                                       |
