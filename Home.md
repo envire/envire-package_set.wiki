@@ -22,7 +22,9 @@
 | envire\-orogen\-envire\_exporters     |             |            |                                       |
 | envire\-orogen\-envire\_orogen        | Sascha      |            |                                       |
 | envire\.github\.io                    | Anna?            |            | Keep up to date?                                      |
-| simulation\-envire\_mars              | Raúl        |            |                                       |
+| simulation\-envire\_mars              | Raúl        |        arneboe
+/
+smurf_parser    |                                       |
 | envire\-envire\_fcl                   | Raúl        |            |                                       |
 | base\-types                           |             |            | Part of envire? Branches: several branches merge and remove? -> Sascha? It is fork from Sascha's repo                   |
 | gui\-vizkit3d\_plugin\_information    |             |            |                                       |
@@ -38,7 +40,7 @@
 | base\-numeric Archived                |             |     State       |                                       |
 | smurf                                 | Raúl, Anna        |            | The library is used in envire_smurf. Read smurf and create its c++ representation. Move the repo to other group (e.g. simulation)? Branch: urdf_typedefs check if the changes should be moved into master?   |
 | control\-kdl\_parser                  |             |            | Can be acrhived or deleted. The pull request was meraged                                     |
-| smurf\_parser                         | Raúl        |            | Raúl: TODO Check if can be archieved |
+| smurf\_parser                         | Raúl        |            |The repo is behind its fork (arneboe/smurf_parser). Arneboe/smurf_parser is a fork from rock-simulation/smurf_parser. There are difference between two repos. Check it and merge? |
 | slam\-maps\_converter                 |             |            | Archive?                              |
 | slam\-maps\_fight                     |             |            | Archive?                              |
 | slam\-envire\_old                     |             |            | Archive?                              |
