@@ -28,7 +28,7 @@
 | gui\-vizkit3d\_plugin\_information    |             |            |                                       |
 | envire\-envire\_collision             | Raúl        |            |                                       |
 | envire\-envire\_collider\_mls         | Raúl        |            |                                       |
-| gui\-envire\_visualizer               |             |            |                                       |
+| gui\-envire\_visualizer               | Steffen            |            |                                       |
 | gui\-envire\_visualizer\_urdf\_plugin |             |            |                                       |
 | envire\-orogen\-envire\_core          |             |            |                                       |
 | envire\-orogen\-envire\_pcl           | Sascha      |            |                                       |
