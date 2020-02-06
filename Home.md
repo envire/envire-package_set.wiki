@@ -34,7 +34,7 @@ smurf_parser    |                                       |
 | gui\-envire\_visualizer\_urdf\_plugin |             |            |                                       |
 | envire\-orogen\-envire\_core          |             |            | Sascha? Typekit for EnvireGraph                                      |
 | envire\-orogen\-envire\_pcl           | Sascha      |            |                                       |
-| slam\-orogen\-maps                    |             |            | Obsolete? Generate MLS from Pointcloud. Rename to envire\-orogen\-maps-tools or move it to slam?                            |
+| slam\-orogen\-maps                    |             |            | Obsolete? Generate MLS from Pointcloud.  Rename to envire\-orogen\-maps-tools or move it to slam?  Is it up-to-date?                          |
 | envire\-orogen\-envire\_octomap       | Sascha      |            |                                       |
 | gdal                                  |             |            |                                       |
 | base\-numeric Archived                |             |     State       |                                       |
