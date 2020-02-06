@@ -1,5 +1,5 @@
 
-|                                       | Resposibles | Maintainer | Comments                              |
+|                                       | Responsibles | Maintainer | Comments                              |
 |---------------------------------------|-------------|------------|---------------------------------------|
 | envire\-package\_set                  | Raúl        |            |                                       |
 | base\-boost\_serialization            | Anna        |            |                                       |
