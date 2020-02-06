@@ -36,7 +36,7 @@
 | envire\-orogen\-envire\_octomap       | Sascha      |            |                                       |
 | gdal                                  |             |            |                                       |
 | base\-numeric Archived                |             |            |                                       |
-| smurf                                 | Raúl        |            | Raúl: TODO Check if can be archieved |
+| smurf                                 | Raúl        |            | Branch: urdf_typedefs Smurf Library is used in  StateMachine von Janosch. |
 | control\-kdl\_parser                  |             |            | Can be acrhived or deleted. The pull request was meraged                                     |
 | smurf\_parser                         | Raúl        |            | Raúl: TODO Check if can be archieved |
 | slam\-maps\_converter                 |             |            | Archive?                              |
