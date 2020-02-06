@@ -2,7 +2,7 @@
 |                                       | Resposibles | Maintainer | Comments                              |
 |---------------------------------------|-------------|------------|---------------------------------------|
 | envire\-package\_set                  | Raúl        |            |                                       |
-| base\-boost\_serialization            |             |            |                                       |
+| base\-boost\_serialization            | Anna        |            |                                       |
 | envire\-envire\_smurf                 | Raúl        | Raúl       |                                       |
 | slam\-maps                            | Sascha      |            |                                       |
 | envire\-orogen\-envire\_maps          | Sascha      |            |                                       |
