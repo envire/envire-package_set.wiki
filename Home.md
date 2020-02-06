@@ -9,7 +9,7 @@
 | envire\-envire\_urdf                  | Steffen     | Raúl, Anna | Loader + Visualizer                   |
 | envire\-envire\_octomap               | Sascha      |            | Wrapper + Visualizer                  |
 | envire\-envire\_pcl                   | Sascha      |            | Wrapper                               |
-| envire\-envire\_gis                   | Raul        |            | TODO: Set as discontinued in readme   |
+| envire\-envire\_gis                   | Raúl        |            | TODO: Set as discontinued in readme   |
 | tools\-plugin\_manager                | Sascha | Raúl            | TODO: Move to DFKI-RIC group          |
 | envire\-envire\_maps                  | Sascha      |            | Wrapper for SLAM/maps                 |
 | envire\-envire\_core                  | Steffen     | Raúl, Anna, Sascha, Christoph |                    |
@@ -17,7 +17,7 @@
 | simulation\-orogen\-envire\_mars      | Raúl        | Anna, Steffen | Move it to separate package_set envire-simulation? Goal is to merge to the rock-simulation group |
 | buildconf                             | Steffen     | Raúl       |                                       |
 | gui\-vizkit3d                         | Sascha      |            | Part of Envire?  Branch: class_loader_blabla merge and remove?                      |
-| base\-logging                         | Raul            |            | Part of envire?  Branch: feature-add-destroy merge and remove?               |
+| base\-logging                         | Raúl            |            | Part of envire?  Branch: feature-add-destroy merge and remove?               |
 | envire\-tutorials                     | Anna        | All           | Need it?                                      |
 | envire\-orogen\-envire\_exporters     | Sascha      | Anna, Raul, Steffen | Small tasks to load and dump MLS                                 |
 | envire\-orogen\-envire\_orogen        | Sascha      |            | Ruby code, type export for boost serialization and spatio temporal types                                      |
@@ -41,4 +41,4 @@
 | smurf\_parser                         | Raúl        | Anna            |The repo is behind its fork (arneboe/smurf_parser). Arneboe/smurf_parser is a fork from rock-simulation/smurf_parser. There are difference between two repos. Check it and merge? |
 | slam\-maps\_converter                 | Raúl            |            | Empty. Remove?                           |
 | slam\-maps\_fight                     | Raúl            |            | Empty. Remove?                              |
-| slam\-envire\_old                     | Raul        |            | Remove if not needed.           |
+| slam\-envire\_old                     | Raúl        |            | Remove if not needed.           |
