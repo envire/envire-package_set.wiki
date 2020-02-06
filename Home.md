@@ -2,7 +2,7 @@
 |                                       | Resposibles | Maintainer | Comments                              |
 |---------------------------------------|-------------|------------|---------------------------------------|
 | envire\-package\_set                  | Raúl        |            |                                       |
-| base\-boost\_serialization            | Anna        |           ? Since we have a new version of envire_mars?  |                                       |
+| base\-boost\_serialization            | Anna        |            |                                       |
 | envire\-envire\_smurf                 | Raúl        | Raúl       |                                       |
 | slam\-maps                            | Sascha, Anna|            |   Christoph?                          |
 | envire\-orogen\-envire\_maps          | Sascha      |            |                                       |
@@ -22,7 +22,7 @@
 | envire\-orogen\-envire\_exporters     |             |            |                                       |
 | envire\-orogen\-envire\_orogen        | Sascha      |            |                                       |
 | envire\.github\.io                    | Anna?            |            | Keep up to date?                                      |
-| simulation\-envire\_mars              | Raúl, Anna        |            | Can be archived later? -> Raul                                     |
+| simulation\-envire\_mars              | Raúl, Anna        |            | Since we have a new version of envire_mars. Can be archived later? -> Raul ?                                      |
 | envire\-envire\_fcl                   | Raúl        |            |                                       |
 | base\-types                           |             |            | Part of envire? Branches: several branches merge and remove? -> Sascha? It is fork from Sascha's repo                   |
 | gui\-vizkit3d\_plugin\_information    |             |            |                                       |
