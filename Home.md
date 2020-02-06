@@ -36,8 +36,7 @@
 | envire\-orogen\-envire\_octomap       | Sascha      |            |                                       |
 | gdal                                  |             |            |                                       |
 | base\-numeric Archived                |             |     State       |                                       |
-| smurf                                 | Raúl, Anna        |            | The library is used in envire_smurf. Read smurf and create its c++ representation. Move the repo to other group (e.g. simulation)?
-Branch: urdf_typedefs check if the changes should be moved into master?   |
+| smurf                                 | Raúl, Anna        |            | The library is used in envire_smurf. Read smurf and create its c++ representation. Move the repo to other group (e.g. simulation)? Branch: urdf_typedefs check if the changes should be moved into master?   |
 | control\-kdl\_parser                  |             |            | Can be acrhived or deleted. The pull request was meraged                                     |
 | smurf\_parser                         | Raúl        |            | Raúl: TODO Check if can be archieved |
 | slam\-maps\_converter                 |             |            | Archive?                              |
