@@ -39,6 +39,6 @@
 | smurf                                 | Raúl         | Anna           | Used in envire_smurf. Read smurf and create its c++ representation. Branch: urdf_typedefs check if the changes should be moved into master   |
 | control\-kdl\_parser                  | Raúl            |            | Can be acrhived or deleted. The pull request was merged. Check if the Entern installation is fine without it |
 | smurf\_parser                         | Raúl        | Anna            |The repo is behind its fork (arneboe/smurf_parser). Arneboe/smurf_parser is a fork from rock-simulation/smurf_parser. There are difference between two repos. Check it and merge? |
-| slam\-maps\_converter                 |             |            | Empty. Remove?                           |
-| slam\-maps\_fight                     |             |            | Empty. Remove?                              |
+| slam\-maps\_converter                 | Raúl            |            | Empty. Remove?                           |
+| slam\-maps\_fight                     | Raúl            |            | Empty. Remove?                              |
 | slam\-envire\_old                     | Raul        |            | Remove if not needed.           |
