@@ -38,7 +38,7 @@
 | base\-numeric Archived                |             |     State       | Branch: experimental_oriented_variance repo differs to its original repo. Keep changes or merge it to rock-core/base\-numeric -> Christoph?                                     |
 | smurf                                 | Raúl, Anna        |            | The library is used in envire_smurf. Read smurf and create its c++ representation. Move the repo to other group (e.g. simulation)? Branch: urdf_typedefs check if the changes should be moved into master?   |
 | control\-kdl\_parser                  |             |            | Can be acrhived or deleted. The pull request was meraged                                     |
-| smurf\_parser                         | Raúl        |            |The repo is behind its fork (arneboe/smurf_parser). Arneboe/smurf_parser is a fork from rock-simulation/smurf_parser. There are difference between two repos. Check it and merge? |
+| smurf\_parser                         | Raúl, Anna        |            |The repo is behind its fork (arneboe/smurf_parser). Arneboe/smurf_parser is a fork from rock-simulation/smurf_parser. There are difference between two repos. Check it and merge? |
 | slam\-maps\_converter                 |             |            | Empty. Remove?                           |
 | slam\-maps\_fight                     |             |            | Empty. Remove?                              |
 | slam\-envire\_old                     |             |            | Archive? Last commit 6 years ago. Rename to envire_v1?                               |
