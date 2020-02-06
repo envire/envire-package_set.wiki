@@ -2,7 +2,7 @@
 |                                       | Resposibles | Maintainer | Comments                              |
 |---------------------------------------|-------------|------------|---------------------------------------|
 | envire\-package\_set                  | Raúl        |            |                                       |
-| base\-boost\_serialization            | Anna        |            |                                       |
+| base\-boost\_serialization            | Anna        |           ? Since we have a new version of envire_mars?  |                                       |
 | envire\-envire\_smurf                 | Raúl        | Raúl       |                                       |
 | slam\-maps                            | Sascha, Anna|            |   Christoph?                          |
 | envire\-orogen\-envire\_maps          | Sascha      |            |                                       |
@@ -35,7 +35,7 @@
 | slam\-orogen\-maps                    |             |            | Obsolete? Generate MLS from Pointcloud.  Rename to envire\-orogen\-maps-tools or move it to slam?  Is it up-to-date?                          |
 | envire\-orogen\-envire\_octomap       | Sascha      |            |                                       |
 | gdal                                  |             |            |                                       |
-| base\-numeric Archived                |             |     State       | Branch: experimental_oriented_variance repo differs to its original repo. Keep changes or merge it to rock-core/base\-numeric -> Christoph?                                     |
+| base\-numeric Archived                |             |     State       | Branch: experimental_oriented_variance repo differs from its original repo. Keep changes or merge it to rock-core/base\-numeric -> Christoph?                                     |
 | smurf                                 | Raúl, Anna        |            | The library is used in envire_smurf. Read smurf and create its c++ representation. Move the repo to other group (e.g. simulation)? Branch: urdf_typedefs check if the changes should be moved into master?   |
 | control\-kdl\_parser                  |             |            | Can be acrhived or deleted. The pull request was meraged                                     |
 | smurf\_parser                         | Raúl, Anna        |            |The repo is behind its fork (arneboe/smurf_parser). Arneboe/smurf_parser is a fork from rock-simulation/smurf_parser. There are difference between two repos. Check it and merge? |
