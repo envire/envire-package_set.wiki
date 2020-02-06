@@ -12,9 +12,9 @@
 | envire\-envire\_gis                   | Raul        |            | TODO: Set as discontinued in readme   |
 | tools\-plugin\_manager                | Sascha | Raúl            | TODO: Move to DFKI-RIC group          |
 | envire\-envire\_maps                  | Sascha      |            | Wrapper for SLAM/maps                 |
-| envire\-envire\_core                  | Raúl        |            |                                       |
-| envire\-envire\_visualizer            | Raúl        |            |                                       |
-| simulation\-orogen\-envire\_mars      | Raúl       | Raúl, Anna        | Move it to separate package_set envire-simulation? -> Raul                                      |
+| envire\-envire\_core                  | Steffen     | Raúl, Anna, Sascha, Christoph |                    |
+| envire\-envire\_visualizer            | Steffen     | Raúl       |                                       |
+| simulation\-orogen\-envire\_mars      | Raúl        | Anna, Steffen | Move it to separate package_set envire-simulation? Goal is to merge to the rock-simulation group |
 | buildconf                             | Raúl        |            |                                       |
 | gui\-vizkit3d                         |             |            | Part of envire?  Branch: class_loader_blabla merge and remove? -> Sascha?                     |
 | base\-logging                         |             |            | Part of envire?  Branch: feature-add-destroy merge and remove?               |
