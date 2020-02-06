@@ -14,7 +14,7 @@
 | envire\-envire\_maps                  | Sascha      |            |                                       |
 | envire\-envire\_core                  | Raúl        |            |                                       |
 | envire\-envire\_visualizer            | Raúl        |            |                                       |
-| simulation\-orogen\-envire\_mars      | Raúl, Anna        | Raúl       |                                       |
+| simulation\-orogen\-envire\_mars      | Raúl, Anna        | Raúl       | Move it to separate package_set envire-simulation? -> Raul                                      |
 | buildconf                             | Raúl        |            |                                       |
 | gui\-vizkit3d                         |             |            | Part of envire?  Branch: class_loader_blabla merge and remove? -> Sascha?                     |
 | base\-logging                         |             |            | Part of envire?  Branch: feature-add-destroy merge and remove?               |
