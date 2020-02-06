@@ -4,7 +4,7 @@
 | envire\-package\_set                  | Raúl        |            |                                       |
 | base\-boost\_serialization            | Anna        |            |                                       |
 | envire\-envire\_smurf                 | Raúl        | Raúl, Anna       |                                       |
-| slam\-maps                            | Sascha      | Sascha, Christoph?, Anna           |                          |
+| slam\-maps                            | Sascha      | Sascha, Christoph? Anna           |                          |
 | envire\-orogen\-envire\_maps          | Sascha      |            |                                       |
 | envire\-envire\_urdf                  | Raúl        | Raúl, Anna       |                                       |
 | envire\-envire\_octomap               | Sascha      |            |                                       |
