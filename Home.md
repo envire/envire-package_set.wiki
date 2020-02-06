@@ -37,7 +37,7 @@
 | gdal                                  |             |            |                                       |
 | base\-numeric Archived                |             |            |                                       |
 | smurf                                 | Raúl        |            | Raúl: TODO Check if can be archieved |
-| control\-kdl\_parser                  |             |            | Can be acrhived. The pull request was meraged                                     |
+| control\-kdl\_parser                  |             |            | Can be acrhived or deleted. The pull request was meraged                                     |
 | smurf\_parser                         | Raúl        |            | Raúl: TODO Check if can be archieved |
 | slam\-maps\_converter                 |             |            | Archive?                              |
 | slam\-maps\_fight                     |             |            | Archive?                              |
