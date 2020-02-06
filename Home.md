@@ -18,9 +18,9 @@
 | buildconf                             | Steffen     | Raúl       |                                       |
 | gui\-vizkit3d                         | Sascha    |           | Part of Envire?  Branch: class_loader_blabla merge and remove? -> Sascha?                     |
 | base\-logging                         | Raul            |            | Part of envire?  Branch: feature-add-destroy merge and remove?               |
-| envire\-tutorials                     | Anna?            |            | Need it?                                      |
-| envire\-orogen\-envire\_exporters     |             |            |                                       |
-| envire\-orogen\-envire\_orogen        | Sascha      |            |                                       |
+| envire\-tutorials                     | Anna        | All           | Need it?                                      |
+| envire\-orogen\-envire\_exporters     | Sascha      | Anna, Raul, Steffen | Small tasks to load and dump MLS                                 |
+| envire\-orogen\-envire\_orogen        | Sascha      |            | Ruby code, type export for boost serialization and spatio temporal types                                      |
 | envire\.github\.io                    | Anna?            |            | Keep up to date?                                      |
 | simulation\-envire\_mars              | Raúl        | Anna           | Since we have a new version of envire_mars. Can be archived later? -> Raul ?                                      |
 | envire\-envire\_fcl                   | Raúl        |            |                                       |
