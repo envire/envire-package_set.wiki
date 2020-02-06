@@ -1,9 +1,9 @@
 
-|                                       | Responsibles | Maintainer | Comments                              |
+|                                       | Maintainer  | Developers | Comments                              |
 |---------------------------------------|-------------|------------|---------------------------------------|
-| envire\-package\_set                  | Raúl        |            |                                       |
-| base\-boost\_serialization            | Anna        |            |                                       |
-| envire\-envire\_smurf                 | Raúl        | Raúl, Anna       |                                       |
+| envire\-package\_set                  | Steffen     | Raúl       |                                       |
+| base\-boost\_serialization            | Anna        | Sascha     |                                       |
+| envire\-envire\_smurf                 | Raúl        | Raúl, Anna |                                       |
 | slam\-maps                            | Sascha      | Sascha, Christoph? Anna           |                          |
 | envire\-orogen\-envire\_maps          | Sascha      |            |                                       |
 | envire\-envire\_urdf                  | Raúl        | Raúl, Anna       |                                       |
