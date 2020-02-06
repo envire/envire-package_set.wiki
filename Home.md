@@ -30,7 +30,7 @@
 | envire\-envire\_collider\_mls         | Raúl        |            |                                       |
 | gui\-envire\_visualizer               | Steffen            |            |                                       |
 | gui\-envire\_visualizer\_urdf\_plugin |             |            |                                       |
-| envire\-orogen\-envire\_core          |             |            |                                       |
+| envire\-orogen\-envire\_core          |             |            | Sascha? Typekit for EnvireGraph                                      |
 | envire\-orogen\-envire\_pcl           | Sascha      |            |                                       |
 | slam\-orogen\-maps                    |             |            | Obsolete?                             |
 | envire\-orogen\-envire\_octomap       | Sascha      |            |                                       |
