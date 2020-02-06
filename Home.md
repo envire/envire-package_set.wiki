@@ -18,10 +18,10 @@
 | buildconf                             | Raúl        |            |                                       |
 | gui\-vizkit3d                         |             |            | Part of envire?  Branch: class_loader_blabla merge and remove? -> Sascha?                     |
 | base\-logging                         |             |            | Part of envire?  Branch: feature-add-destroy merge and remove?               |
-| envire\-tutorials                     |             |            | Up to date?                                      |
+| envire\-tutorials                     | Anna?            |            | Need it?                                      |
 | envire\-orogen\-envire\_exporters     |             |            |                                       |
 | envire\-orogen\-envire\_orogen        | Sascha      |            |                                       |
-| envire\.github\.io                    |             |            |                                       |
+| envire\.github\.io                    | Anna?            |            | Keep up to date?                                      |
 | simulation\-envire\_mars              | Raúl        |            |                                       |
 | envire\-envire\_fcl                   | Raúl        |            |                                       |
 | base\-types                           |             |            | Part of envire?                       |
