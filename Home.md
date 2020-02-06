@@ -22,9 +22,7 @@
 | envire\-orogen\-envire\_exporters     |             |            |                                       |
 | envire\-orogen\-envire\_orogen        | Sascha      |            |                                       |
 | envire\.github\.io                    | Anna?            |            | Keep up to date?                                      |
-| simulation\-envire\_mars              | Raúl        |        arneboe
-/
-smurf_parser    |                                       |
+| simulation\-envire\_mars              | Raúl        |            |                                       |
 | envire\-envire\_fcl                   | Raúl        |            |                                       |
 | base\-types                           |             |            | Part of envire? Branches: several branches merge and remove? -> Sascha? It is fork from Sascha's repo                   |
 | gui\-vizkit3d\_plugin\_information    |             |            |                                       |
