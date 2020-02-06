@@ -8,8 +8,8 @@
 | envire\-orogen\-envire\_maps          | Sascha      | Anna       |                                       |
 | envire\-envire\_urdf                  | Steffen     | Raúl, Anna | Loader + Visualizer                   |
 | envire\-envire\_octomap               | Sascha      |            | Wrapper + Visualizer                  |
-| envire\-envire\_pcl                   | Sascha      |            |                                       |
-| envire\-envire\_gis                   |             |            |                                       |
+| envire\-envire\_pcl                   | Sascha      |            | Wrapper                               |
+| envire\-envire\_gis                   |             |            | TODO: Set as discontinued in readme                    |
 | tools\-plugin\_manager                | Raúl, Sascha |            |                                       |
 | envire\-envire\_maps                  | Sascha      |            |                                       |
 | envire\-envire\_core                  | Raúl        |            |                                       |
