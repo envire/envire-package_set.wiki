@@ -3,10 +3,10 @@
 |---------------------------------------|-------------|------------|---------------------------------------|
 | envire\-package\_set                  | Raúl        |            |                                       |
 | base\-boost\_serialization            | Anna        |            |                                       |
-| envire\-envire\_smurf                 | Raúl        | Raúl       |                                       |
+| envire\-envire\_smurf                 | Raúl, Anna        | Raúl       |                                       |
 | slam\-maps                            | Sascha, Anna|            |   Christoph?                          |
 | envire\-orogen\-envire\_maps          | Sascha      |            |                                       |
-| envire\-envire\_urdf                  | Raúl        | Raúl       |                                       |
+| envire\-envire\_urdf                  | Raúl, Anna        | Raúl       |                                       |
 | envire\-envire\_octomap               | Sascha      |            |                                       |
 | envire\-envire\_pcl                   | Sascha      |            |                                       |
 | envire\-envire\_gis                   |             |            |                                       |
