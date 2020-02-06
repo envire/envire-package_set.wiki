@@ -16,7 +16,7 @@
 | envire\-envire\_visualizer            | Steffen     | Raúl       |                                       |
 | simulation\-orogen\-envire\_mars      | Raúl        | Anna, Steffen | Move it to separate package_set envire-simulation? Goal is to merge to the rock-simulation group |
 | buildconf                             | Steffen     | Raúl       |                                       |
-| gui\-vizkit3d                         | Sascha      |            | Part of Envire?  Branch: class_loader_blabla merge and remove? -> Sascha?                     |
+| gui\-vizkit3d                         | Sascha      |            | Part of Envire?  Branch: class_loader_blabla merge and remove?                      |
 | base\-logging                         | Raul            |            | Part of envire?  Branch: feature-add-destroy merge and remove?               |
 | envire\-tutorials                     | Anna        | All           | Need it?                                      |
 | envire\-orogen\-envire\_exporters     | Sascha      | Anna, Raul, Steffen | Small tasks to load and dump MLS                                 |
@@ -24,7 +24,7 @@
 | envire\.github\.io                    | Anna        |            | Keep up to date                                |
 | simulation\-envire\_mars              | Raúl        | Anna       | To keep until MLS interaction is merged in Rock-Simulation. WIP [here](https://github.com/annaborn/mars/tree/envire) |
 | envire\-envire\_fcl                   | Christoph         | Raúl           |                                       |
-| base\-types                           | Raúl        |            | Part of envire? Branches: several branches merge and remove? -> Sascha? It is fork from Sascha's repo: TODO: Delete the repo if not needed to build and run Entern                   |
+| base\-types                           | Raúl        |            | Part of envire? Branches: several branches merge and remove? It is fork from Sascha's repo: TODO: Delete the repo if not needed to build and run Entern                   |
 | gui\-vizkit3d\_plugin\_information    | Steffen     |            |                                       |
 | envire\-envire\_collision             | Raúl        | Sascha, Christoph       |                                       |
 | envire\-envire\_collider\_mls         | Raúl        | Sascha, Christoph      |                                       |
