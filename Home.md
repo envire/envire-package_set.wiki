@@ -10,7 +10,8 @@
 | envire\-envire\_octomap               | Sascha      |            | Wrapper + Visualizer                  ||
 | envire\-envire\_pcl                   | Sascha      |            | Wrapper                               ||
 | envire\-envire\_gis                   | Raúl        |            | TODO: Set as discontinued in readme   ||
-| tools\-plugin\_manager                | Sascha | Raúl            | ---DONE--- TODO: Move to DFKI-RIC group          |DONE|
+| tools\-plugin\_manager                | Sascha | Raúl            | ---DONE--- 
+TODO: Move to DFKI-RIC group          |DONE|
 | envire\-envire\_maps                  | Sascha      |            | Wrapper for SLAM/maps                 ||
 | envire\-envire\_core                  | Steffen     | Raúl, Anna, Sascha, Christoph |                    ||
 | envire\-envire\_visualizer            | Steffen     | Raúl       |                                       ||
