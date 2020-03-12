@@ -1,6 +1,6 @@
 
-|                                       | Maintainer  | Developers | Comments                              |Status|
-|---------------------------------------|-------------|------------|---------------------------------------|------|
+|                                  | Maintainer  | Developers | Comments                              |Status|
+|----------------------------------|-------------|------------|---------------------------------------|------|
 | envire\-package\_set                  | Steffen     | Raúl       | TODO: Simulation packages definition missing                                       ||
 | base\-boost\_serialization            | Anna        | Sascha     |                                       ||
 | envire\-envire\_smurf                 | Raúl        | Anna, Steffen |                                    ||
